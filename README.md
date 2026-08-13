@@ -12,6 +12,13 @@
 
 Whether you need to quickly sample a color from your screen or dial in the perfect HSL value via the spherical color wheel, Color Picker provides a frictionless, premium experience.
 
+## 📸 Screenshots
+
+<div align="center">
+  <img src="ScreenShot_1.png" width="45%" alt="Screenshot 1" style="margin-right: 2%; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);" />
+  <img src="ScreenShot_2.png" width="45%" alt="Screenshot 2" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);" />
+</div>
+
 ## ✨ Features
 
 - 🧊 **Apple-Native Glassmorphism**: Utilizes macOS native window vibrancy for a stunning, borderless translucent widget feel.
@@ -78,6 +85,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Color Picker** 是一款专为设计师和开发者打造的超现代、原生级 macOS 取色器工具。它基于 **Tauri 2.0**、**Vue 3** 和 **TypeScript** 构建，并深度调用了 macOS 原生私有 API 实现了惊艳的全透明毛玻璃背景效果，完美融入苹果生态。
 
 无论是从屏幕上快速吸取颜色，还是通过球形色轮微调 HSL 色值，它都能为你提供丝滑、无感的沉浸式体验。
+
+## 📸 应用截图
+
+<div align="center">
+  <img src="ScreenShot_1.png" width="45%" alt="Screenshot 1" style="margin-right: 2%; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);" />
+  <img src="ScreenShot_2.png" width="45%" alt="Screenshot 2" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);" />
+</div>
 
 ## ✨ 核心特性
 
